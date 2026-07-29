@@ -1,0 +1,6 @@
+Name,Age,Score,Major,Pass,NewScore,Info,Excellent
+Alice,21,90,Math,True,95,Alice is 21,True
+Bob,24,82,Physics,True,87,Bob is 24,False
+Tom,20,95,CS,True,100,Tom is 20,True
+Lucy,23,76,Math,False,81,Lucy is 23,False
+Mike,25,88,CS,True,93,Mike is 25,False
